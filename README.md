@@ -70,7 +70,7 @@ Before publishing, provide the production domain:
 
 ## Before launch
 
-- Replace remaining approved-information placeholders in `js/config.js`, including rates, unknown room details, and sample reviews.
+- Replace remaining approved-information placeholders in `js/config.js`, including rates, unknown room details, and approved guest-review content.
 - Replace every placeholder image in `images/` with approved photos.
 - Verify the approved room descriptions, rates, capacity, facilities, addresses, distances, timings, policies, and contact details.
 - Check that genuine guest review text is used only with permission.
