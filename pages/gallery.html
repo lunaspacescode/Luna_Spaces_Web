@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<!-- Property-filtered photography gallery with an accessible image lightbox. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Luna Spaces</title>
+  <meta name="description" content="Browse photo galleries for Hotel Bela Goa, Luna Spaces Blues in Mumbai, and Luna Spaces Riva in Thane.">
+  <meta property="og:type" content="website"><meta property="og:title" content="Gallery | Luna Spaces"><meta property="og:description" content="Explore photo collections for Luna Spaces properties in Goa and Maharashtra."><meta property="og:url" content="https://lunaspaces.com/pages/gallery.html"><meta property="og:image" content="../images/og-share.svg">
+  <link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/animations.css"><link rel="stylesheet" href="../css/themes.css">
+  <script src="../js/config.js" defer></script><script src="../js/layout.js" defer></script><script src="../js/main.js" defer></script><script src="../js/nav.js" defer></script><script src="../js/theme.js" defer></script><script src="../js/gallery.js" defer></script>
+</head>
+<body>
+  <header class="site-header" data-site-header></header>
+  <main id="main">
+    <section class="page-hero"><div class="container page-hero__inner"><p class="eyebrow">Take a look around</p><h1>The Luna Spaces gallery</h1><p>Filter by property and open any image to view it larger. Luna Spaces Blues room and attached bathroom photos are now included.</p></div></section>
+    <section class="section"><div class="container">
+      <div class="filter-list" aria-label="Filter gallery by property">
+        <button class="filter-button" type="button" data-gallery-filter="all" aria-pressed="true">All stays</button>
+        <button class="filter-button" type="button" data-gallery-filter="hotel-bela-goa" aria-pressed="false">Hotel Bela Goa</button>
+        <button class="filter-button" type="button" data-gallery-filter="blues" aria-pressed="false">Luna Spaces Blues</button>
+        <button class="filter-button" type="button" data-gallery-filter="riva" aria-pressed="false">Luna Spaces Riva</button>
+      </div>
+      <div class="gallery-grid" data-gallery data-render-gallery="true" aria-label="Luna Spaces property photos"></div>
+    </div></section>
+  </main>
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <h2 class="sr-only" id="lightbox-title">Photo viewer</h2>
+    <div class="lightbox__controls">
+      <button type="button" data-lightbox-prev aria-label="Previous photo">Previous</button>
+      <button type="button" data-lightbox-close aria-label="Close photo viewer">Close</button>
+      <button type="button" data-lightbox-next aria-label="Next photo">Next</button>
+    </div>
+    <img src="" alt="">
+  </div>
+  <footer class="site-footer" data-site-footer></footer><div class="floating-actions" data-floating-actions></div>
+  <style>.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.gallery-card{margin:0;overflow:hidden;border-radius:var(--radius);background:var(--surface);box-shadow:0 8px 25px rgba(31,42,68,.08)}.gallery-item{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}.gallery-item img{width:100%;aspect-ratio:4/3;object-fit:cover}.gallery-card figcaption{padding:.75rem 1rem;font-weight:600}.lightbox__controls button{padding:.5rem .85rem;border-radius:999px}@media(max-width:760px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.gallery-grid{grid-template-columns:1fr}}</style>
+</body>
+</html>
+
