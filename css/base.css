@@ -1,0 +1,40 @@
+/* Global reset, design tokens, typography, and accessible defaults. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  --cream: #FAF6EF;
+  --navy: #1F2A44;
+  --gold: #C9A55C;
+  --sage: #8FB3A8;
+  --sand: #EFE7DA;
+  --white: #FFFFFF;
+  --muted: #596174;
+  --line: #DDD5C8;
+  --surface: #FFFCF7;
+  --shadow: 0 16px 42px rgba(31, 42, 68, .10);
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Playfair Display", Georgia, serif;
+  --radius: 1.25rem;
+  --content-width: 1200px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+body { margin: 0; background: var(--cream); color: var(--navy); font: 400 1rem/1.7 var(--font-body); }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+h1, h2, h3, h4 { margin: 0 0 .75em; font-family: var(--font-heading); font-weight: 600; line-height: 1.15; }
+h1 { font-size: clamp(2.6rem, 7vw, 5.5rem); }
+h2 { font-size: clamp(2rem, 4vw, 3.25rem); }
+h3 { font-size: clamp(1.35rem, 2.5vw, 1.8rem); }
+p { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.25rem; }
+::selection { color: var(--navy); background: var(--gold); }
+:focus-visible { outline: 3px solid #80621F; outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.skip-link { position: fixed; z-index: 1000; top: .75rem; left: .75rem; transform: translateY(-160%); padding: .7rem 1rem; background: var(--white); border-radius: .5rem; }
+.skip-link:focus { transform: translateY(0); }

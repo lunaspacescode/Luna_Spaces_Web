@@ -1,0 +1,45 @@
+publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), camera=(), microphone=()"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[redirects]]
+  from = "https://www.lunaspaces.com/*"
+  to = "https://lunaspaces.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/hotel-bela-goa.html"
+  to = "/pages/properties/hotel-bela-goa/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/luna-spaces-blues.html"
+  to = "/pages/properties/luna-spaces-blues/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/luna-spaces-riva.html"
+  to = "/pages/properties/luna-spaces-riva/"
+  status = 301

@@ -1,0 +1,26 @@
+/* User-selectable light and soft-navy dark color themes. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --cream: #202B43;
+  --navy: #F7F1E7;
+  --gold: #D7B76F;
+  --sage: #A7C9BD;
+  --sand: #2B3853;
+  --white: #172137;
+  --muted: #D0D5DF;
+  --line: #526078;
+  --surface: #26334D;
+  --shadow: 0 16px 42px rgba(0,0,0,.24);
+}
+[data-theme="dark"] .site-header { background: rgba(32,43,67,.96); }
+[data-theme="dark"] .field input,
+[data-theme="dark"] .field select,
+[data-theme="dark"] .field textarea { color: var(--navy); background: #F7F1E7; }
+[data-theme="dark"] .eyebrow { color: #E6CC91; }
+[data-theme="dark"] .floating-actions .whatsapp { color: #172137; }
+[data-theme="dark"] .amenity-confirmation,
+[data-theme="dark"] .room-confirmation { color: #E6CC91; }
+[data-theme="dark"] .field-error,
+[data-theme="dark"] .form-status--error { color: #FFB4AB; }
+[data-theme="dark"] .primary-nav a:hover,
+[data-theme="dark"] .primary-nav a[aria-current="page"] { color: #E6CC91; }
