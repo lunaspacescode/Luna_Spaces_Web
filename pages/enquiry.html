@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- Booking starts with a direct guest enquiry; no online payment or instant confirmation. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send an Enquiry | Luna Spaces</title>
+  <meta name="description" content="Enquire about Hotel Bela Goa in Panjim, Blues in Mumbai, or Riva in Thane. We will confirm availability and price directly.">
+  <meta property="og:type" content="website"><meta property="og:title" content="Send an Enquiry | Luna Spaces"><meta property="og:description" content="Share your stay details and ask about availability in Panjim, Mumbai, or Thane.">  <meta property="og:url" content="https://lunaspaces.com/pages/enquiry.html"><meta property="og:image" content="../images/og-share.svg">
+  <link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/animations.css"><link rel="stylesheet" href="../css/themes.css">
+  <script src="../js/config.js" defer></script><script src="../js/layout.js" defer></script><script src="../js/main.js" defer></script><script src="../js/nav.js" defer></script><script src="../js/theme.js" defer></script><script src="../js/enquiry.js" defer></script>
+</head>
+<body>
+  <header class="site-header" data-site-header></header>
+  <main id="main">
+    <section class="page-hero"><div class="container page-hero__inner"><p class="eyebrow">Enquiry first, booking after</p><h1>Tell us about your stay</h1><p>Share your details and we will confirm availability and price. Your booking is not confirmed until we have completed the confirmation process with you.</p></div></section>
+    <section class="section"><div class="container enquiry-layout">
+      <div class="card enquiry-card">
+        <form data-enquiry-form novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="guest-name">Your name <span aria-hidden="true">*</span></label><input id="guest-name" name="name" autocomplete="name" required aria-describedby="error-name"><span class="field-error" id="error-name" data-error-for="name"></span></div>
+            <div class="field"><label for="guest-phone">Phone with country code <span aria-hidden="true">*</span></label><input id="guest-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 9XXXX XXXXX" required aria-describedby="error-phone"><span class="field-error" id="error-phone" data-error-for="phone"></span></div>
+            <div class="field"><label for="guest-email">Email address <span class="field-note">(optional)</span></label><input id="guest-email" name="email" type="email" autocomplete="email" aria-describedby="error-email"><span class="field-error" id="error-email" data-error-for="email"></span></div>
+            <div class="field"><label for="property">Property <span aria-hidden="true">*</span></label><select id="property" name="property" required aria-describedby="error-property">            <option value="">Choose a property</option><option value="hotel-bela-goa">Luna Spaces Hotel Bela Goa</option><option value="luna-spaces-blues">Luna Spaces Blues</option><option value="luna-spaces-riva">Luna Spaces Riva</option></select><span class="field-error" id="error-property" data-error-for="property"></span></div>
+            <div class="field"><label for="room-type">Room or stay <span aria-hidden="true">*</span></label><select id="room-type" name="roomType" required disabled aria-describedby="error-roomType"><option value="">Select a property first</option></select><span class="field-error" id="error-roomType" data-error-for="roomType"></span></div>
+            <div class="field"><label for="guests">Number of guests <span aria-hidden="true">*</span></label><input id="guests" name="guests" type="number" min="1" step="1" inputmode="numeric" required aria-describedby="error-guests"><span class="field-error" id="error-guests" data-error-for="guests"></span></div>
+            <div class="field"><label for="check-in">Check-in <span aria-hidden="true">*</span></label><input id="check-in" name="checkIn" type="date" required aria-describedby="error-checkIn"><span class="field-error" id="error-checkIn" data-error-for="checkIn"></span></div>
+            <div class="field"><label for="check-out">Check-out <span aria-hidden="true">*</span></label><input id="check-out" name="checkOut" type="date" required aria-describedby="error-checkOut"><span class="field-error" id="error-checkOut" data-error-for="checkOut"></span></div>
+            <div class="field field--full"><label for="message">Message <span class="field-note">(optional)</span></label><textarea id="message" name="message" placeholder="Share any questions or stay preferences."></textarea></div>
+          </div>
+          <div class="honeypot" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <p class="required-note">We use your details only to reply to your enquiry.</p>
+          <p class="required-note">Fields marked * are required.</p>
+          <button class="button" type="submit">Continue to WhatsApp</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+        <div class="call-option"><p>Prefer to speak with us?</p><a class="button button--outline" data-enquiry-call href="contact.html">Call Us: <span data-config-content="contact.phone"></span></a></div>
+      </div>
+      <aside class="enquiry-aside">
+        <div class="card card__body"><p class="eyebrow">How it works</p><h2>Four simple steps</h2><ol class="enquiry-steps"><li><strong>Send enquiry</strong><span>Tell us your preferred stay and dates.</span></li><li><strong>We confirm availability and price</strong><span>We check the details with you directly.</span></li><li><strong>Advance payment</strong><span>Payment is discussed only after availability and price are confirmed.</span></li><li><strong>Booking confirmed</strong><span>We confirm the booking once the agreed steps are complete.</span></li></ol></div>
+        <div class="notice"><strong>No instant booking or online payment.</strong><p>Submitting this form opens a WhatsApp draft. You must send the message in WhatsApp for us to receive it.</p></div>
+      </aside>
+    </div></section>
+  </main>
+  <footer class="site-footer" data-site-footer></footer><div class="floating-actions" data-floating-actions></div>
+  <style>.honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}.enquiry-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:2rem;align-items:start}.enquiry-card{padding:clamp(1.2rem,4vw,2rem)}.enquiry-steps{display:grid;gap:1rem;padding-left:1.4rem}.enquiry-steps li{padding-left:.2rem}.enquiry-steps span{display:block;color:var(--muted);font-size:.92rem}.enquiry-aside{display:grid;gap:1rem}.call-option{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}.field-note,.required-note{color:var(--muted);font-size:.85rem}.required-note{margin-top:1.1rem}@media(max-width:800px){.enquiry-layout{grid-template-columns:1fr}}</style>
+</body>
+</html>
