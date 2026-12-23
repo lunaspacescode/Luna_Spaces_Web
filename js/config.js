@@ -8,10 +8,10 @@
   const rivaAddress = "Solitaire C Wing, 2806, Next to Planet Hollywood and Bayer House, Hiranandani Estate, Patlipada, Ghodbunder Road, Thane West 400607";
 
   const hotelRooms = [
-    { id: "kitchen", name: "1 Bedroom Kitchen", price: "[ADD PRICE]", summary: "Apartment-style room with a bedroom and a kitchen.", details: "[CONFIRM size, kitchen equipment, and maximum guests]" },
-    { id: "premium", name: "Premium Room", price: "[ADD PRICE]", summary: "Spacious room with a lounge corner, armchairs, work desk and AC.", details: "[CONFIRM remaining room details and maximum guests]" },
-    { id: "deluxe", name: "Deluxe Room", price: "[ADD PRICE]", summary: "Cosy room with fresh linen, work desk, round mirror, TV, AC and a window with curtains.", details: "[CONFIRM room size and maximum guests]" },
-    { id: "superior", name: "Superior Room", price: "[ADD PRICE]", summary: "[ADD DESCRIPTION]", details: "[CONFIRM features, room size and maximum guests]" }
+    { id: "kitchen", name: "1 Bedroom Kitchen", price: "Price on enquiry", summary: "Apartment-style room with a bedroom and a kitchen.", details: "[CONFIRM size, kitchen equipment, and maximum guests]" },
+    { id: "premium", name: "Premium Room", price: "Price on enquiry", summary: "Spacious room with a lounge corner, armchairs, work desk and AC.", details: "[CONFIRM remaining room details and maximum guests]" },
+    { id: "deluxe", name: "Deluxe Room", price: "Price on enquiry", summary: "Cosy room with fresh linen, work desk, round mirror, TV, AC and a window with curtains.", details: "[CONFIRM room size and maximum guests]" },
+    { id: "superior", name: "Superior Room", price: "Price on enquiry", summary: "[ADD DESCRIPTION]", details: "[CONFIRM features, room size and maximum guests]" }
   ];
 
   const IMAGES = {
@@ -68,7 +68,7 @@
       postalCode: "400076", phone: "+91 9321481028", checkIn: "11:00 AM", checkOut: "10:00 AM",
       checkInSchema: "11:00", checkOutSchema: "10:00", MAP_EMBED_URL: mapEmbedUrl(bluesAddress),
       nearbyPlaces: "[ADD NEARBY PLACES]", type: "Shared 3 BHK serviced apartment",
-      rooms: [{ id: "entire", name: "3 BHK serviced apartment", price: "[ADD PRICE]", summary: "A shared 3 BHK serviced apartment.", details: "[CONFIRM occupancy and facilities]" }],
+      rooms: [{ id: "entire", name: "3 BHK serviced apartment", price: "Price on enquiry", summary: "A shared 3 BHK serviced apartment.", details: "[CONFIRM occupancy and facilities]" }],
       amenities: [{ name: "Wi-Fi", icon: "wifi", confirmed: false }, { name: "Air conditioning", icon: "snow", confirmed: false }, { name: "Television", icon: "tv", confirmed: false }, { name: "Kitchen or kitchenette", icon: "kitchen", confirmed: false }, { name: "Housekeeping", icon: "sparkle", confirmed: false }, { name: "Parking", icon: "car", confirmed: false }],
       photos: IMAGES.blues, policies: { cancellation: "[ADD CANCELLATION SUMMARY]", idRequirements: "[CONFIRM ID REQUIREMENTS]", houseRules: "[ADD HOUSE RULES]", privacy: "[ADD PRIVACY POLICY DETAILS]" }
     },
@@ -79,7 +79,7 @@
       postalCode: "400607", phone: "+91 9321481028", checkIn: "11:00 AM", checkOut: "10:00 AM",
       checkInSchema: "11:00", checkOutSchema: "10:00", MAP_EMBED_URL: mapEmbedUrl(rivaAddress),
       nearbyPlaces: "[ADD NEARBY PLACES]", type: "Studio serviced apartment",
-      rooms: [{ id: "studio", name: "Studio serviced apartment", price: "[ADD PRICE]", summary: "A studio serviced apartment.", details: "[CONFIRM occupancy and facilities]" }],
+      rooms: [{ id: "studio", name: "Studio serviced apartment", price: "Price on enquiry", summary: "A studio serviced apartment.", details: "[CONFIRM occupancy and facilities]" }],
       amenities: [{ name: "Wi-Fi", icon: "wifi", confirmed: false }, { name: "Air conditioning", icon: "snow", confirmed: false }, { name: "Television", icon: "tv", confirmed: false }, { name: "Kitchen or kitchenette", icon: "kitchen", confirmed: false }, { name: "Housekeeping", icon: "sparkle", confirmed: false }, { name: "Parking", icon: "car", confirmed: false }],
       photos: IMAGES.riva, policies: { cancellation: "[ADD CANCELLATION SUMMARY]", idRequirements: "[CONFIRM ID REQUIREMENTS]", houseRules: "[ADD HOUSE RULES]", privacy: "[ADD PRIVACY POLICY DETAILS]" }
     }
@@ -89,7 +89,7 @@
     SITE_URL: "https://lunaspaces.com",
     SUPABASE_URL: "[ADD SUPABASE URL]",
     SUPABASE_ANON_KEY: "[ADD SUPABASE ANON KEY]",
-    GITHUB_REPO_URL: "[ADD GITHUB REPO URL]",
+    GITHUB_REPO_URL: "https://github.com/lunaspacescode/Luna_Spaces_Web",
     brand: { name: "Luna Spaces", tagline: "Considered stays in Goa & Maharashtra", location: "Goa, Mumbai & Thane, India" },
     contact: { phone: "+91 93214 81028", rawPhone: "+91 9321481028", whatsappNumber: "919321481028", email: "lunaspaces01@gmail.com", hours: "[CONFIRM CONTACT HOURS]" },
     booking: { propertyTypes: PROPERTIES, monthlyRates: "[ADD MONTHLY RATES]", cancellation: "[ADD CANCELLATION SUMMARY]", idRequirements: "[CONFIRM ID REQUIREMENTS]", houseRules: "[ADD HOUSE RULES]" },
