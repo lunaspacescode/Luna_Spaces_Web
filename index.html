@@ -1,0 +1,110 @@
+﻿<!doctype html>
+<!-- Luna Spaces home page: introduce three stays across Goa and Maharashtra. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luna Spaces | Stays in Goa &amp; Maharashtra</title>
+  <meta name="description" content="Explore Luna Spaces stays in Panjim, Goa; Mumbai; and Thane, Maharashtra. Enquire directly about your chosen property.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luna Spaces | Stays in Goa &amp; Maharashtra">
+  <meta property="og:description" content="Explore Hotel Bela Goa in Panjim, Luna Spaces Blues in Mumbai, and Luna Spaces Riva in Thane.">
+  <meta property="og:url" content="https://lunaspaces.com/">
+  <meta property="og:image" content="images/og-share.svg">
+  <meta name="theme-color" content="#FAF6EF">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/slider.js" defer></script>
+  <script src="js/widgets.js" defer></script>
+</head>
+<body>
+  <header class="site-header" data-site-header></header>
+  <main id="main" data-schema-property="business" data-schema-description="Luna Spaces offers Hotel Bela Goa in Panjim, Goa; Luna Spaces Blues in Mumbai; and Luna Spaces Riva in Thane, Maharashtra.">
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="home-hero__media" data-hero-slider>
+        <img class="hero-image" data-hero-image data-config-image="hero1" src="images/hero-1.svg" alt="Placeholder Goa stay photograph, to be replaced" width="1200" height="800">
+        <div class="home-hero__shade"></div>
+        <div class="container home-hero__content">
+          <p class="eyebrow">Three stays across three locations</p>
+          <h1 id="hero-title">Make room for<br>your kind of stay.</h1>
+          <p>Choose Hotel Bela Goa in Panjim, Luna Spaces Blues in Mumbai, or Luna Spaces Riva in Thane.</p>
+          <div class="home-hero__actions"><a class="button" href="pages/enquiry.html">Check Availability</a><a class="button button--outline" href="#stays">Explore the stays</a></div>
+        </div>
+        <div class="hero-controls container" aria-label="Hero slideshow controls">
+          <button type="button" class="carousel-control" data-slide-prev aria-label="Previous photo">â€¹</button>
+          <div><button type="button" class="hero-dot" data-slide-to="0" aria-label="Show photo 1" aria-pressed="true"></button><button type="button" class="hero-dot" data-slide-to="1" aria-label="Show photo 2" aria-pressed="false"></button><button type="button" class="hero-dot" data-slide-to="2" aria-label="Show photo 3" aria-pressed="false"></button></div>
+          <button type="button" class="carousel-control" data-slide-next aria-label="Next photo">â€º</button>
+        </div>
+      </div>
+      <div class="container availability-wrap">
+        <form class="availability-widget card" data-availability-form data-enquiry-url="pages/enquiry.html" aria-label="Check stay availability">
+          <div class="field"><label for="home-checkin">Check-in</label><input id="home-checkin" name="checkIn" type="date" required></div>
+          <div class="field"><label for="home-checkout">Check-out</label><input id="home-checkout" name="checkOut" type="date" required></div>
+          <div class="field"><label for="home-guests">Guests</label><select id="home-guests" name="guests" required><option value="">Select</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6 or more</option></select></div>
+          <button class="button" type="submit">Check Availability</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="stays">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">Choose your stay</p><h2>Three distinct stays</h2><p>Explore the details, then send us an enquiry. We will confirm availability and price with you directly.</p></div>
+        <div class="grid grid--3">
+          <article class="card card--lift reveal"><img class="card__image" data-config-image="belaExterior" src="images/bela-exterior.svg" alt="Hotel Bela Goa exterior or representative property photo" width="1200" height="800" loading="lazy"><div class="card__body"><p class="eyebrow">Panjim, Goa</p><h3>Luna Spaces Hotel Bela Goa</h3><p>A hotel with four room types, from an apartment-style 1 Bedroom Kitchen to Premium, Deluxe, and Superior rooms.</p><a class="button button--outline button--small" href="pages/properties/hotel-bela-goa/index.html">Explore the hotel</a></div></article>
+          <article class="card card--lift reveal"><img class="card__image" data-config-image="blues1" src="images/blues-room-101.jpeg" alt="Room 101 at Luna Spaces Blues with a double bed and blue accents" width="1200" height="800" loading="lazy"><div class="card__body"><p class="eyebrow">Powai, Mumbai, Maharashtra</p><h3>Luna Spaces Blues</h3><p>A shared 3 BHK serviced apartment. Ask us about your dates, room arrangements, and long-stay options.</p><a class="button button--outline button--small" href="pages/properties/luna-spaces-blues/index.html">Explore Blues</a></div></article>
+          <article class="card card--lift reveal"><img class="card__image" data-config-image="riva1" src="images/riva-1.svg" alt="Representative Luna Spaces Riva property photo" width="1200" height="800" loading="lazy"><div class="card__body"><p class="eyebrow">Thane West, Maharashtra</p><h3>Luna Spaces Riva</h3><p>A studio serviced apartment for an independent stay. Get in touch to discuss the details.</p><a class="button button--outline button--small" href="pages/properties/luna-spaces-riva/index.html">Explore Riva</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand">
+      <div class="container grid grid--2 align-center">
+        <div class="reveal"><p class="eyebrow">A helpful place to start</p><h2>Which stay is right for me?</h2><p>Tell us what brings you to the area for a quick pointer. Confirm occupancy and room suitability with us before you book.</p></div>
+        <div class="card card__body reveal" data-stay-selector>
+          <div class="field"><label for="travel-style">I am travelling as a...</label><select id="travel-style"><option value="">Choose your travel style</option><option value="couple">Couple</option><option value="family">Family</option><option value="friends">Friends group</option><option value="longstay">Long stay guest</option><option value="business">Business traveller</option></select></div>
+          <p class="recommendation" data-recommendation aria-live="polite">Choose a travel style to see a suggestion.</p>
+          <a class="button button--small" href="pages/enquiry.html">Ask us what fits</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid--2 align-center">
+        <div class="reveal"><img class="story-image" data-config-image="about1" src="images/about-1.svg" alt="Luna Spaces hospitality photo placeholder" width="1200" height="800" loading="lazy"></div>
+        <div class="reveal"><p class="eyebrow">A stay that starts with a conversation</p><h2>Plan your stay, your way</h2><p>Share your travel dates, group, and what matters to you. Our team will check availability and price before you decide. No online payment or instant booking.</p><ol class="booking-steps"><li><strong>Send an enquiry</strong><span>Tell us about your stay.</span></li><li><strong>We confirm availability and price</strong><span>Get the details directly from us.</span></li><li><strong>Advance payment</strong><span>Only after you agree to proceed.</span></li><li><strong>Booking confirmed</strong><span>We confirm once the process is complete.</span></li></ol><a class="button" href="pages/enquiry.html">Start an enquiry</a></div>
+      </div>
+    </section>
+
+    <section class="section section--sand">
+      <div class="container grid grid--2 align-center">
+        <div><p class="eyebrow">Stay a little longer</p><h2>Long-stay and monthly enquiries</h2><p>Considering an extended stay? Ask about Luna Spaces Blues, Luna Spaces Riva, or Hotel Bela Goa's 1 Bedroom Kitchen. Monthly availability and rates: <span data-config-content="content.monthlyRates"></span>.</p><a class="button button--navy" href="pages/enquiry.html?stay=long">Ask about a longer stay</a></div>
+        <div class="card card__body"><h3>Have a quick question?</h3><p>Open WhatsApp with a question ready to send. We will reply with details for your dates.</p><div class="quick-questions"><a class="button button--outline button--small" data-quick-question="Hello Luna Spaces, do you have availability for my dates?">Ask about availability</a><a class="button button--outline button--small" data-quick-question="Hello Luna Spaces, could you share your rates and what is included?">Ask about rates</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+  <div class="floating-actions" data-floating-actions></div>
+  <style>
+    .home-hero__media{position:relative;min-height:min(760px,82svh);overflow:hidden;background:var(--navy)}
+    .home-hero__media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .home-hero__shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,28,47,.76),rgba(18,28,47,.12))}
+    .home-hero__content{position:relative;z-index:1;display:flex;min-height:min(760px,82svh);flex-direction:column;justify-content:center;align-items:flex-start;padding-block:4rem;color:#fff}
+    .home-hero__content .eyebrow{color:#f2d896}.home-hero__content h1{max-width:760px}.home-hero__content>p:not(.eyebrow){max-width:590px;font-size:1.15rem}
+    .home-hero__actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem}.home-hero__actions .button--outline{color:white;border-color:white}
+    .hero-controls{position:absolute;z-index:2;right:0;bottom:2rem;left:0;display:flex;align-items:center;justify-content:flex-end;gap:1rem}
+    .hero-dot{width:12px;height:12px;margin:0 .25rem;border:1px solid #fff;border-radius:50%;background:transparent;cursor:pointer}.hero-dot[aria-pressed=true]{background:#fff}
+    .availability-wrap{position:relative;z-index:3;margin-top:-2rem}.availability-widget{display:grid;grid-template-columns:1fr 1fr .7fr auto;align-items:end;gap:1rem;padding:1.25rem}
+    .align-center{align-items:center}.story-image{width:100%;border-radius:var(--radius);box-shadow:var(--shadow)}.booking-steps{display:grid;gap:.75rem;list-style:none;padding:0;counter-reset:steps}.booking-steps li{display:grid;grid-template-columns:2rem 1fr;column-gap:.7rem;counter-increment:steps}.booking-steps li:before{content:counter(steps);grid-row:span 2;display:grid;width:2rem;height:2rem;place-items:center;border-radius:50%;background:var(--gold);font-weight:700}.booking-steps span{color:var(--muted);font-size:.92rem}.recommendation{min-height:3.5rem;margin-top:1rem}.quick-questions{display:flex;flex-wrap:wrap;gap:.5rem}
+    @media(max-width:700px){.availability-widget{grid-template-columns:1fr 1fr}.availability-widget .button{grid-column:1/-1}.home-hero__media,.home-hero__content{min-height:72svh}}
+  </style>
+</body>
+</html>
+
